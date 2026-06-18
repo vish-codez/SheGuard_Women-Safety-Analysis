@@ -1,4 +1,14 @@
+# SheGuard: Women's Safety Measures Application
 
+An impactful tech solution designed to provide proactive safety measures, real-time tracking, and emergency alert tools for women's protection.
+
+## 👥 Team & Contributions
+* **Vishwaa U (Core Developer):** Built and structured the primary application layers, interface logic, and full-stack component integrations.
+* **Karan Perumal (Collaborator):** Contributed to initial project mapping and data assets.
+
+---
+
+## 🚀 Core Features
 Parental Control:
 Parents or guardians can monitor their child’s digital interactions for safety. The app allows parents to:
 Receive automatic notifications when suspicious or inappropriate messages are detected on the user’s phone.
